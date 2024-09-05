@@ -7,3 +7,8 @@ Ein _Wiki_ ist ein Werkzeug für Wissens-Management. In Buchform kennt man solch
 Ich (MtLam) werde das Wiki dafür nutzen, um Mitarbeitern und Autoren Leitfäden an die Hand zu geben, wie sie die bestehende Webseite ergänzen können oder wie sie neue Artikel / Webseiten schreiben müssen und damit verknüpfte Dateien (Bilder, PDFs, Powerpoints, vielleicht sogar Audios oder Videos) organisieren müssen, wenn sie _selk-schwartau.de_ durch ihre Beiträge bereichern wollen. 
 
 Im Moment ist dieses Wiki noch leer, aber das wird sich _peu à peu_ ändern.
+
+## Übersicht
+
+- [[Workflow für Autoren|AuthorWorkflow]]
+- [[Git für Autoren|GitForAuthors]]
