@@ -53,6 +53,9 @@ gewünscht!”, und wir speichern unsere Änderungen ein letztes Mal ab.
 
 #### Schritt 3: Unsere Änderungen in Git registrieren (‚committen‘)
 
+> [!note]
+> Ausführlich mit Erklärungen: [[hier|GitForAuthors]]
+
 Jetzt geht es darum, unsere Arbeit zu sichern und für alle Team-Mitglieder
 zugänglich zu machen. Sichern müssen wir sie gegen unbeabsichtigtes Löschen, 
 oder unbeabsichtigtes Überschreiben, entweder durch uns selbst oder durch
