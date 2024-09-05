@@ -66,7 +66,7 @@ geht in _Visual Studio Code_ wie folgt vor sich:
 0. Weiterarbeiten, bis wir an den Punkt kommen, wo wir sagen: „So soll es sein,
    so kann es bleiben. So hab ich es mir gewünscht!“ Das ist der perfekte
    Moment, um unsere Arbeit bei Git zu registrieren, im Insider-Jargon: zu
-   committen. In Git geschieht das so:
+   committen. In VS Code geschieht das so:
     
     1. Wir klicken den Git-Button ganz links in VS Code.
     0. Bei den `Changes` klicken wir auf das `+` bei jeder Datei, die wir für
