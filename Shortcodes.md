@@ -104,7 +104,7 @@ vero eos et accusam et justo duo dolores et ea rebum.
 1. Zeile 1–4 markiert die _Start-Auszeichnung,_ Zeile 8 die
    _Abschluss-Auszeichnung._
 2. Zeile 2+3 sind Bild-Informationen. `image` gibt den
-   [[Bildpfad|NeuerContent#Bildpfade] an, `alt` den
+   [[Bildpfad|NeuerContent#Bildpfade]] an, `alt` den
    [[Ersatztext|NeuerContent#Bildpfade]]. 
 3. Die Zeilen 5–7 sind der _Markdown_-Block, den Hugo in das HTML des
    _Shortcodes_ einbauen wird.
