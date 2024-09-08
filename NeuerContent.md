@@ -118,13 +118,13 @@ Eintrag „BigPic:“. Akzeptiert werden nur Bilder, die im `images`-Ordner der
 aktuellen Rubrik abgelegt sind.
 
 Um ein großes Bild zwischen zwei Absätzen zu platzieren, verwendet man den
-[[Shortcode wide-pic|Shortcodes]].
+[[Shortcode wide-pic|Shortcodes#wide-pic]].
 
 Um ein kleineres Bild links neben einem Absatz zu platzieren, verwendet man den
-[[Shortcode img-left|Shortcodes]]
+[[Shortcode img-left|Shortcodes#img-left-und-img-right]]
 
 Um ein kleineres Bild rechts neben einem Absatz zu platzieren, verwendet man
-den [[Shortcode img-right|Shortcodes]]
+den [[Shortcode img-right|Shortcodes#img-left-und-img-right]]
 
 
 ### Bildpfade
