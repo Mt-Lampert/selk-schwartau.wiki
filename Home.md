@@ -13,3 +13,5 @@ Im Moment ist dieses Wiki noch leer, aber das wird sich _peu à peu_ ändern.
 - [[Wie Inhalte in Hugo organisiert werden|ContentOrganization]]
 - [[Workflow für Autoren|AuthorWorkflow]]
 - [[Git für Autoren|GitForAuthors]]
+- [[Wie man einen neuen Artikel schreibt|NeuerContent]]
+- [[Wie man mit Shortcodes arbeitet|Shortcodes]]
