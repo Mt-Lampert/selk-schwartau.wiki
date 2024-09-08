@@ -135,7 +135,7 @@ abgelegt werden, in dem wir gerade arbeiten. Nehmen wir an, für unseren Artikel
 `gruppe-auf-der-wartburg.png`, das wir als zentrales Themenbild für diesen
 Artikel verwenden möchten.
 
-Wir haben dieses Bild im Ordner `aktuell/image` abgelegt.
+Wir haben dieses Bild im Ordner `aktuell/images` abgelegt.
 
 Da es als Themenbild für unseren Artikel sein soll, genügt es, im _Front Matter_ 
 folgenden Eintrag vorzunehmen:
